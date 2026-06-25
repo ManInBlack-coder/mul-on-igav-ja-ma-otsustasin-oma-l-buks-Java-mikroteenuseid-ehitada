@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<getParcelByCadastralNumberRequest xmlns="http://ministry.ee/parcel/soap">
+    <cadastralNumber>00000:000:0000</cadastralNumber>
+</getParcelByCadastralNumberRequest>

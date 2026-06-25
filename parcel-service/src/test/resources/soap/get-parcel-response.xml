@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<getParcelByCadastralNumberResponse xmlns="http://ministry.ee/parcel/soap">
+    <parcel>
+        <cadastralNumber>12345:678:9012</cadastralNumber>
+        <areaHectares>4.50</areaHectares>
+        <landUseType>ARABLE</landUseType>
+        <ownerApplicantId>11111111-2222-3333-4444-555555555555</ownerApplicantId>
+        <municipality>Tartu vald</municipality>
+    </parcel>
+</getParcelByCadastralNumberResponse>

@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: gateway
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: applicant-service
+              uri: ${APPLICANT_SERVICE_URL:http://localhost:8081}
+              predicates:
+                - Path=/api/applicants/**
+            - id: parcel-service
+              uri: ${PARCEL_SERVICE_URL:http://localhost:8082}
+              predicates:
+                - Path=/api/parcels/**
+            - id: application-service
+              uri: ${APPLICATION_SERVICE_URL:http://localhost:8083}
+              predicates:
+                - Path=/api/applications/**
+
+server:
+  port: 8080

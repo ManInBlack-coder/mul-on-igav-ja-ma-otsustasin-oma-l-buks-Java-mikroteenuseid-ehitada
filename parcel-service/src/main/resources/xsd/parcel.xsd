@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="http://ministry.ee/parcel/soap"
+           targetNamespace="http://ministry.ee/parcel/soap"
+           elementFormDefault="qualified">
+
+    <xs:element name="getParcelByCadastralNumberRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="cadastralNumber" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getParcelByCadastralNumberResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="parcel" type="tns:parcelDetails" minOccurs="0"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="parcelDetails">
+        <xs:sequence>
+            <xs:element name="cadastralNumber" type="xs:string"/>
+            <xs:element name="areaHectares" type="xs:decimal"/>
+            <xs:element name="landUseType" type="xs:string"/>
+            <xs:element name="ownerApplicantId" type="xs:string"/>
+            <xs:element name="municipality" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
